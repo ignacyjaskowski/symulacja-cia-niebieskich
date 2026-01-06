@@ -1,0 +1,1 @@
+# symulacja-cia-niebieskich
